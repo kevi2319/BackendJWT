@@ -1,0 +1,9 @@
+# Ignorar la carpeta de Visual Studio
+.vs/
+
+# Ignorar la solución de Visual Studio (opcional, pero recomendado)
+*.sln
+
+# Otras carpetas que no son necesarias
+bin/
+obj/
